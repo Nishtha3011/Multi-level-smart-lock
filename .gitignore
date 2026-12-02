@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Machine learning generated files
+ml_snapshots/
+*.pkl
+*.joblib
+
+# Generated datasets and logs
+ml_event_log.csv
+event_log.csv
+
+# Sensitive configuration
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
